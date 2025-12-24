@@ -1,0 +1,2 @@
+# SwarmTrade
+SwarmTrade is a turn-based multiplayer Snapchat game where Gemini-powered markets and Bitmoji traders teach economic intuition. AI drives procedural scenarios and agent simulations, giving Gen Z a safe sandbox to explore market behaviour and game theory in short, social play sessions.
